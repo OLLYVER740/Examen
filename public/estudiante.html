@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notas del Estudiante - Universidad</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Notas del Estudiante</h1>
+            <nav>
+                <a href="/" class="nav-link">Inicio</a>
+                <a href="/registrar" class="nav-link">Registrar Nota</a>
+                <a href="/registrar-estudiante" class="nav-link">Registrar Estudiante</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="notas-section">
+                <div id="student-info" class="student-info"></div>
+                
+                <div id="loading" class="loading">Cargando notas...</div>
+                <div id="error" class="error" style="display: none;"></div>
+                
+                <div id="notas-content" style="display: none;">
+                    <h3>Notas Registradas</h3>
+                    <table id="notas-table" class="notas-table">
+                        <thead>
+                            <tr>
+                                <th>Materia</th>
+                                <th>Nota</th>
+                            </tr>
+                        </thead>
+                        <tbody id="notas-body"></tbody>
+                    </table>
+                    
+                    <div id="promedio" class="promedio"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/js/estudiante.js"></script>
+</body>
+</html>

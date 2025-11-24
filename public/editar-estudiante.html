@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Estudiante - Universidad</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✏️ Editar Estudiante</h1>
+            <nav>
+                <a href="/" class="nav-link">Inicio</a>
+                <a href="/registrar" class="nav-link">Registrar Nota</a>
+                <a href="/registrar-estudiante" class="nav-link">Registrar Estudiante</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="form-section">
+                <form id="estudiante-form" class="nota-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        <small class="error-text" id="nombre-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ci">Cédula de Identidad:</label>
+                        <input type="text" id="ci" name="ci" required>
+                        <small>Formato: Solo números (5-15 dígitos)</small>
+                        <small class="error-text" id="ci-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                        <small class="error-text" id="email-error"></small>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Actualizar Estudiante</button>
+                        <button type="button" id="btn-eliminar" class="btn-danger">Eliminar Estudiante</button>
+                        <a href="/" class="btn-secondary">Cancelar</a>
+                    </div>
+                </form>
+
+                <div id="message" class="message" style="display: none;"></div>
+                <div id="loading" class="loading">Cargando datos del estudiante...</div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/js/editar-estudiante.js"></script>
+</body>
+</html>

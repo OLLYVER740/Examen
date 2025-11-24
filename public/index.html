@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universidad - Sistema de Notas</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Universidad - Sistema de Notas</h1>
+            <nav>
+                <a href="/" class="nav-link active">Inicio</a>
+                <a href="/registrar" class="nav-link">Registrar Nota</a>
+                <a href="/registrar-estudiante" class="nav-link">Registrar Estudiante</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h2>Lista de Estudiantes</h2>
+                <div id="loading" class="loading">Cargando estudiantes...</div>
+                <div id="error" class="error" style="display: none;"></div>
+                <div id="estudiantes-list" class="estudiantes-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
